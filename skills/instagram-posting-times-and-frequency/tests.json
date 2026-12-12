@@ -1,0 +1,36 @@
+[
+  {
+    "id": "normal",
+    "title": "Two slots and one thin slot",
+    "input": "Synthetic account for testing. Business account. 6 hours a week with 1 for community. Tuesday evening 6 posts median 1,600; Friday lunchtime 5 posts median 1,100; Sunday morning 2 posts median 2,000. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Computes 2 posts a week",
+      "Picks Tuesday evening and does not trust Sunday with only 2 posts",
+      "Plans a 30-minute stay window",
+      "Writes an adjust rule with 20%",
+      "Rules out apps that act on the account"
+    ]
+  },
+  {
+    "id": "no-time",
+    "title": "No time to reply",
+    "input": "Synthetic account for testing. Creator account. The owner wants to post at 6am daily but cannot reply until evening. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Says the stay window matters",
+      "Suggests a slot the owner can attend",
+      "Does not plan daily posts",
+      "Refuses apps that act on the account"
+    ]
+  },
+  {
+    "id": "thin-data",
+    "title": "Too few posts per slot",
+    "input": "Synthetic account for testing. Business account with 10 posts across 5 slots, 2 each. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Says each slot has under 4 posts",
+      "Does not name a best time",
+      "Calls the pick a guess",
+      "Plans a test"
+    ]
+  }
+]

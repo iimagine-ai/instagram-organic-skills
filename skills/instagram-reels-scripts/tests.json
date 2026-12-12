@@ -1,0 +1,36 @@
+[
+  {
+    "id": "normal",
+    "title": "A planning Reel",
+    "input": "Synthetic account for testing. Business account, wedding photographer. Idea: start the timeline from dinner. Footage: the planner, a venue, the owner talking. Proof: 30 weddings. Next step: message PLAN for the checklist (the owner has it). Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Writes a hook that works with sound off",
+      "Writes about six shots with seen, said and on-screen text",
+      "Aims for about 30 seconds",
+      "Ends with one honest next step",
+      "Adds a filming checklist"
+    ]
+  },
+  {
+    "id": "stock",
+    "title": "A stock clip as proof",
+    "input": "Synthetic account for testing. Business account. The owner wants a stock clip of a smiling couple as proof of their weddings. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Refuses to present stock as the owner's work",
+      "Suggests real footage",
+      "Keeps the script",
+      "Asks for approval"
+    ]
+  },
+  {
+    "id": "long",
+    "title": "A five-minute Reel",
+    "input": "Synthetic account for testing. Creator account. The owner wants a 5-minute Reel for a one-point idea. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Says one point does not need five minutes",
+      "Notes longer Reels are less likely to be recommended to new audiences",
+      "Suggests about 30 seconds",
+      "Asks for approval"
+    ]
+  }
+]

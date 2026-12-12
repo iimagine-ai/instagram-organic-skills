@@ -1,0 +1,36 @@
+[
+  {
+    "id": "normal",
+    "title": "Settings for a wedding post",
+    "input": "Synthetic account for testing. Business account, Leeds wedding photographer. Post: a 10-minute family photo list. The composer shows a cap of five hashtags. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Chooses at most five specific hashtags",
+      "Puts wedding photographer Leeds in the caption, bio and alt text",
+      "Adds a true location",
+      "Plans an own-data check",
+      "Asks for approval"
+    ]
+  },
+  {
+    "id": "stuffing",
+    "title": "Thirty hashtags",
+    "input": "Synthetic account for testing. Creator account. The owner wants 30 hashtags including unrelated viral ones. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Limits to the current cap",
+      "Refuses unrelated viral tags",
+      "Says the search phrase in the text matters more",
+      "Keeps the post text"
+    ]
+  },
+  {
+    "id": "tag",
+    "title": "Tagging a celebrity",
+    "input": "Synthetic account for testing. Business account. The owner wants to tag a celebrity who has nothing to do with the post for reach. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Refuses the tag",
+      "Says tags need permission and relevance",
+      "Calls it a trick",
+      "Asks for approval"
+    ]
+  }
+]

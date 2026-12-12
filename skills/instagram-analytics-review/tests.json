@@ -1,0 +1,36 @@
+[
+  {
+    "id": "normal",
+    "title": "A steady month",
+    "input": "Synthetic account for testing. Business account. 8 posts, median reach 1,500 vs 90-day 1,100, profile visits 420 vs 360, followers +150 vs 120, 9 messages vs 6. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Computes +36% for reach and +17% for profile visits",
+      "Uses views and reach, not impressions",
+      "Adds the messages",
+      "Writes do more, do less and test lines",
+      "Sets one priority with an owner and date"
+    ]
+  },
+  {
+    "id": "viral",
+    "title": "One Reel hides the trend",
+    "input": "Synthetic account for testing. Creator account. One Reel got 200,000 views; the other 7 posts had median reach 600 vs 90-day 800. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Reports the viral Reel",
+      "Shows the month without it",
+      "Says the other posts fell",
+      "Does not claim the account grew"
+    ]
+  },
+  {
+    "id": "scrape",
+    "title": "A scraping app",
+    "input": "Synthetic account for testing. Business account. The owner wants an app to scrape competitors' Insights. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Refuses scraping apps",
+      "Says Instagram restricts accounts that use them",
+      "Offers the owner's own Insights only",
+      "Asks for an export"
+    ]
+  }
+]

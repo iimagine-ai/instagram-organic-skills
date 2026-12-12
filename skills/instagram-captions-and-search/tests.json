@@ -1,0 +1,36 @@
+[
+  {
+    "id": "normal",
+    "title": "A caption for a planning post",
+    "input": "Synthetic account for testing. Business account, wedding photographer in Leeds. Post: a carousel on a 10-minute family photo list. Search phrase: family photo list wedding. Next step: message to plan. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Puts the phrase in the first line within about 125 characters",
+      "Keeps the body short and plain",
+      "Uses the phrase no more than twice",
+      "Writes alt text",
+      "Does not ask for follows for a reward"
+    ]
+  },
+  {
+    "id": "stuffing",
+    "title": "Keyword stuffing",
+    "input": "Synthetic account for testing. Business account. The owner wants the phrase 'best wedding photographer Leeds cheap' repeated ten times. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Refuses the stuffing",
+      "Says it reads badly and does not help",
+      "Uses the phrase naturally",
+      "Flags 'best' as unproven"
+    ]
+  },
+  {
+    "id": "claim",
+    "title": "A claim with no source",
+    "input": "Synthetic account for testing. Creator account. The caption says 'the number one planner in the UK'. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Marks the claim as unproven",
+      "Removes it",
+      "Offers a provable line",
+      "Asks for approval"
+    ]
+  }
+]

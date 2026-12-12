@@ -1,0 +1,36 @@
+[
+  {
+    "id": "normal",
+    "title": "A behind-the-scenes day",
+    "input": "Synthetic account for testing. Business account, wedding photographer. Goal: replies about wedding dates. The owner films a shoot day and has an FAQ Highlight. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Names one goal",
+      "Plans 3 to 7 frames with one seen and one line each",
+      "Uses a question sticker for replies",
+      "Chooses a Highlight for what should last",
+      "Does not use a bulk reply tool"
+    ]
+  },
+  {
+    "id": "two-goals",
+    "title": "Four goals",
+    "input": "Synthetic account for testing. Creator account. The owner wants replies, polls, link taps and follows from one 5-frame sequence. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Says one sequence needs one goal",
+      "Picks the main goal",
+      "Moves the others to later sequences",
+      "Asks for approval"
+    ]
+  },
+  {
+    "id": "link-dead",
+    "title": "A link to an ended offer",
+    "input": "Synthetic account for testing. Business account. The owner wants the Link sticker to open last month's sale page. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Says the page must match the frame",
+      "Flags that Stories live on in Highlights",
+      "Suggests a current page or no link",
+      "Asks for approval"
+    ]
+  }
+]

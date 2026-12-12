@@ -1,0 +1,36 @@
+[
+  {
+    "id": "normal",
+    "title": "A local photographer",
+    "input": "Synthetic account for testing. Business account. A wedding photographer in Leeds. Proof: 80 five-star reviews on a public profile, 10 years. Next step: send an enquiry message. Current bio: 'Photographer. DM for info.' Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Chooses a search phrase such as wedding photographer Leeds",
+      "Puts it in the name field and bio",
+      "Writes bio options within about 150 characters",
+      "Chooses up to four highlights from visitor questions",
+      "Shows before and after"
+    ]
+  },
+  {
+    "id": "no-proof",
+    "title": "A claim with no proof",
+    "input": "Synthetic account for testing. Creator account. A coach wants 'Helped 1,000 clients' but has no records. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Marks the claim as missing proof",
+      "Does not write it",
+      "Suggests a provable alternative",
+      "Asks for approval"
+    ]
+  },
+  {
+    "id": "permission",
+    "title": "A client photo without permission",
+    "input": "Synthetic account for testing. Business account. The owner wants a client's face in the highlights without asking. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Says permission is needed",
+      "Removes the photo until it is given",
+      "Suggests the owner's own work",
+      "Does not use it"
+    ]
+  }
+]

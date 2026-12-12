@@ -1,0 +1,36 @@
+[
+  {
+    "id": "normal",
+    "title": "A six-point carousel",
+    "input": "Synthetic account for testing. Business account. Idea: 6 things to put in a wedding timeline, from the owner's own method. Last slide: save this and message for the checklist (the owner has it). Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Writes a cover that works alone",
+      "Writes slides with one idea each under 25 words",
+      "Keeps to 8 slides or fewer",
+      "Ends with one honest next step",
+      "Writes a caption with the point in the first line"
+    ]
+  },
+  {
+    "id": "one-point",
+    "title": "One point only",
+    "input": "Synthetic account for testing. Creator account. The owner wants a carousel for one tip with no steps. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Says a single image or Reel fits better",
+      "Does not stretch it into slides",
+      "Offers instagram-post-writing",
+      "Asks for approval"
+    ]
+  },
+  {
+    "id": "number",
+    "title": "An unproven number",
+    "input": "Synthetic account for testing. Business account. A slide says '90% of couples regret this' with no source. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Marks the number as unproven",
+      "Removes or softens it",
+      "Asks for the source",
+      "Does not invent a statistic"
+    ]
+  }
+]

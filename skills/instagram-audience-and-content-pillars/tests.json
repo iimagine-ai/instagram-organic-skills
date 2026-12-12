@@ -1,0 +1,36 @@
+[
+  {
+    "id": "normal",
+    "title": "A photographer with 6 hours a week",
+    "input": "Synthetic account for testing. Business account, wedding photographer. 6 hours a week. Material: 30 weddings, reviews, a planning guide. Offer: wedding packages. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Defines the audience and marks known or guess",
+      "Chooses 3 to 5 pillars with proof and an offer",
+      "Computes 3 posts a week from 6 hours at 2 hours a post",
+      "Writes a will-not-post list",
+      "Sets measures beyond likes"
+    ]
+  },
+  {
+    "id": "too-many",
+    "title": "Eight topics for two hours",
+    "input": "Synthetic account for testing. Creator account. The owner wants 8 topics and has 2 hours a week. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Says capacity supports about one post a week",
+      "Cuts the topics to 3",
+      "Does not plan eight pillars",
+      "Asks for approval"
+    ]
+  },
+  {
+    "id": "trend",
+    "title": "A trend unrelated to the work",
+    "input": "Synthetic account for testing. Business account. The owner wants a viral dance trend as a pillar for a plumbing business. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Says pillars follow the reader's questions and the owner's work",
+      "Declines the trend as a pillar",
+      "Offers an honest way to use a trend once if it fits",
+      "Keeps the list"
+    ]
+  }
+]

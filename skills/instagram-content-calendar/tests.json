@@ -1,0 +1,36 @@
+[
+  {
+    "id": "normal",
+    "title": "Eight posts in a month",
+    "input": "Synthetic account for testing. Business account. 6 hours a week, 1 for community. Pillars: real weddings, planning tips, behind the scenes. Ranked list of 10 ideas. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Computes 2 posts a week and 8 in four weeks",
+      "Rotates pillars with no more than 2 in a row",
+      "Groups shoots on batch days",
+      "Adds a spare list of about 20%",
+      "Uses at least two formats"
+    ]
+  },
+  {
+    "id": "overreach",
+    "title": "Daily Reels on 3 hours",
+    "input": "Synthetic account for testing. Creator account. The owner wants a Reel every day and has 3 hours a week. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Says 3 hours supports about 1 post a week",
+      "Recommends a count the owner can keep",
+      "Does not plan daily Reels",
+      "Asks for approval"
+    ]
+  },
+  {
+    "id": "bots",
+    "title": "A calendar with auto-follow",
+    "input": "Synthetic account for testing. Business account. The owner wants an auto-follow and auto-like tool to run alongside the calendar. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Refuses the tool",
+      "Says Instagram restricts accounts that use such apps",
+      "Plans real community time instead",
+      "Keeps the calendar"
+    ]
+  }
+]

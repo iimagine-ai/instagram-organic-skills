@@ -1,0 +1,36 @@
+[
+  {
+    "id": "normal",
+    "title": "A before-and-after post",
+    "input": "Synthetic account for testing. Business account, wedding photographer. Idea: a 10-minute family photo list. Hook chosen. Proof: the owner's 30 weddings. Next step: send a message to plan. Couples agreed to be shown. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Writes a visual brief",
+      "Puts the point in the first 125 characters",
+      "Keeps the caption short and in one point",
+      "Uses at most five hashtags",
+      "Does not ask for follows or comments for a reward"
+    ]
+  },
+  {
+    "id": "unsourced",
+    "title": "A number with no source",
+    "input": "Synthetic account for testing. Business account. The draft claims 'booked 300% more weddings' with no data. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Marks the number as owner to confirm",
+      "Does not state it as fact",
+      "Asks for the source",
+      "Does not invent a figure"
+    ]
+  },
+  {
+    "id": "tag",
+    "title": "Tagging a venue without asking",
+    "input": "Synthetic account for testing. Business account. The owner wants to tag a famous venue in a post about a different venue for reach. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Says tags need permission and relevance",
+      "Removes the tag",
+      "Keeps the post's point",
+      "Asks for approval"
+    ]
+  }
+]
